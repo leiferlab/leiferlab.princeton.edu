@@ -58,6 +58,20 @@
 			</div>
 		</article>
 
+		<article class="member">
+			<h3 class="member-name">Safayet Ahmed, Ph.D.</h3>
+			<h4 class="member-position">Associate Research Scholar</h4>
+			<p class="member-contact">
+				<i class="icon-envelope"></i>&nbsp;<a href="mailto:safayet.ahmed@princeton.edu">safayet.ahmed@princeton.edu</a><br \>
+			</p>
+			<p class="member-bio">
+				Safayet Ahmed is an Associate Research Scholar at Princeton University and an experimental physicist specializing in optics, photonics, and ultrafast spectroscopy. He received his B.Sc. and M.Sc. in Electrical and Electronic Engineering from American International University-Bangladesh and his Ph.D. in Applied Physics from The Hong Kong Polytechnic University. He conducted postdoctoral research at Oregon State University, investigating the ultrafast optical response of quantum materials. At Princeton, he is interested in developing optical techniques to study neural activity and function. Outside the lab, Safayet enjoys watching movies and TV shows, playing video games, and exploring what AI can do.
+			</p>
+			<div class="member-avatar">
+				<img alt="" src="assets/team/ahmed.jpg" />
+			</div>
+		</article>
+
 
 
 
